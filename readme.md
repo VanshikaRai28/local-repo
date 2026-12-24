@@ -1,1 +1,1 @@
-# this is  new reopsitory
+# this is a new repository
